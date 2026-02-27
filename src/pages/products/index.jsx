@@ -1,12 +1,12 @@
-import React from 'react';
-import ProductCard from '../../components/ProductCard';
+import React from "react";
+import ProductCard from "../../components/ProductCard";
 
 function Products() {
   return (
-    <div>
-        <ProductCard/>
-    </div>
-  )
+    <section>
+      <ProductCard />
+    </section>
+  );
 }
 
 export default Products;
